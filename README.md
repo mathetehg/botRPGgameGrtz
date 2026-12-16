@@ -1,4 +1,4 @@
-# 🛡️ botRPGgameGrtz
+# 🛡️ botRPGrtz
 
 Um bot de RPG para Discord desenvolvido por quem não encontrava a experiência ideal nos bots tradicionais e resolveu criar a sua própria! 
 
